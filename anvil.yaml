@@ -3,7 +3,7 @@ correct_dependency_ids: {}
 db_schema: {}
 dependencies: []
 metadata: {}
-name: Clone of BibliotekaB prijava
+name: BibliotekaBprijavatb
 package_name: custom_signup
 renamed: true
 runtime_options:
